@@ -1,0 +1,1 @@
+This wiki should serve as a collection of notes that more or less serve as a specification, so you don't have to reinvent the wheel yourself. Will be updated whenever.
