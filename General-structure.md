@@ -23,10 +23,10 @@ All data types are stored in little endian, unless specified otherwise. Unverifi
 Possible names may include:  
 `image   ` contains the bytecode.  
 `function` features byte offset tables into the image (and associated function names, if any).  
-`global  ` describes mutable global variables *that are saved and restored as part of game context*.  
-`data    ` describes immutable static variables *that get reset on any given script run*.  
+`global  ` describes mutable global variables.  
+`data    ` describes immutable static variables.  
 `conststr` contains an array of strings and arrays of 4 byte integers with unknown purpose. Strings in image section may refer to index into conststr array, as an optimization of sorts.  
-`linkinf ` *has some sort of linkage information to dynamically link against Windows DLLs.*
+`linkinf ` is usually empty. It contains linkage information for cotopha script objects (.co), thus can be safely ignored.
 
 The list is not exhaustive, and not any item has to appear in the csx, or in any particular order.
 
